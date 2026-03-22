@@ -10,6 +10,8 @@ from typing import Any
 from langchain_ollama import ChatOllama
 from dotenv import load_dotenv
 
+load_dotenv()
+
 class AvailableModels(str, Enum):
     LLAMA_8B = "llama3.1:8b"
     LLAMA_70B = "llama3.1:70b"
